@@ -13,7 +13,7 @@ from craft_generator.cifp.sid import (
 )
 
 KSFO_RUNWAYS = ("01L", "01R", "10L", "10R", "19L", "19R", "28L", "28R")
-EXPECTED_SIDS = {"CIITY3", "GAPP7", "GNNRR3", "MOLEN9", "NIITE4", "SAHEY4", "SEGUL1", "SNTNA2", "SSTIK5", "TRUKN2", "WESLA5"}
+EXPECTED_SIDS = {"CIITY3", "GAPP7", "GNNRR3", "MOLEN9", "NIITE4", "SAHEY5", "SEGUL1", "SNTNA2", "SSTIK5", "TRUKN2", "WESLA5"}
 
 
 def leg(**overrides: object) -> SidRecord:

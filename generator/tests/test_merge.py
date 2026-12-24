@@ -45,7 +45,7 @@ BASE_FIXES = {
     "GNNRR3": "GNNRR",
     "MOLEN9": "MOLEN",
     "NIITE4": "NIITE",
-    "SAHEY4": "SAHEY",
+    "SAHEY5": "SAHEY",
     "SEGUL1": "SEGUL",
     "SNTNA2": "SNTNA",
     "SSTIK5": "PORTE",

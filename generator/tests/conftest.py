@@ -51,9 +51,9 @@ AIRCRAFT_SPECS_SUBSET = FIXTURES / "aircraft_specs.subset.json"
 # The cycle the checked-in CIFP, chart-text and charts-API fixtures were captured from. The golden
 # test compares a document built from them against `data/ksfo.json`, so these three values are the
 # ones the live build of that cycle computed; re-capture the fixtures and update them together.
-FIXTURE_CYCLE = "2609"
-FIXTURE_EFFECTIVE = date(2026, 9, 3)
-FIXTURE_CIFP_SHA256 = "fbea2179a990e1d371d77439961d137e83252582b3c67b6ec85b8d9d11c76cad"
+FIXTURE_CYCLE = "2613"
+FIXTURE_EFFECTIVE = date(2026, 12, 24)
+FIXTURE_CIFP_SHA256 = "6ebfecf3215184dc35f00999ddc477ab7b427925c54eacd2d094552989edce48"
 
 
 def chart_lines(pdf_name: str) -> list[str]:

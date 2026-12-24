@@ -5,12 +5,12 @@ twice, checked in so the navaid and merge tests never touch the network.
 
 | field | value |
 |---|---|
-| AIRAC cycle | 2611 |
-| effective | 2026-10-29 |
-| source | `https://aeronav.faa.gov/Upload_313-d/cifp/CIFP_261029.zip`, member `FAACIFP18` |
-| captured | 2026-10-29 |
-| filter | `line[0] == "S" and line[4] == "D"`, keeping the 53 identifiers KSFO routes name and `AA`, `HLE`, `NEL`, `ST` |
-| rows | 61 over 57 identifiers, every row 132 characters, sorted by identifier |
+| AIRAC cycle | 2613 |
+| effective | 2026-12-24 |
+| source | `https://aeronav.faa.gov/Upload_313-d/cifp/CIFP_261224.zip`, member `FAACIFP18` |
+| captured | 2026-12-24 |
+| filter | `line[0] == "S" and line[4] == "D"`, keeping the 52 identifiers KSFO routes name and `AA`, `HLE`, `NEL`, `ST` |
+| rows | 60 over 56 identifiers, every row 132 characters, sorted by identifier |
 
 The four repeated identifiers are the collision rules: `ST` is an NDB in region `K3` and another in
 `TI`, so the US region wins; `HLE` and `NEL` are a VHF navaid and an NDB of the same name, so the VHF

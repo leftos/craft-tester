@@ -41,9 +41,9 @@ sids:
   NIITE FOUR (RNAV):
     cifp_id: NIITE4
     spoken: Niite Four
-  SAHEY FOUR (RNAV):
-    cifp_id: SAHEY4
-    spoken: Sahey Four
+  SAHEY FIVE (RNAV):
+    cifp_id: SAHEY5
+    spoken: Sahey Five
   SEGUL ONE (RNAV):
     cifp_id: SEGUL1
     spoken: Segul One

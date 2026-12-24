@@ -349,7 +349,12 @@ def test_the_shared_airways_reach_every_airport(ksfo_inputs: AirportInputs) -> N
 
 def test_the_shared_navaid_names_load() -> None:
     names = load_navaid_names(shared_dir() / NAVAID_NAMES_FILE)
-    assert [(row.id, row.spoken) for row in names] == [("ECA", "Manteca VOR"), ("SMA", "Saint Mary's NDB"), ("KAE", "Gangwon VOR")]
+    assert [(row.id, row.spoken) for row in names] == [
+        ("CCR", "Concord VOR"),
+        ("ECA", "Manteca VOR"),
+        ("SMA", "Saint Mary's NDB"),
+        ("KAE", "Gangwon VOR"),
+    ]
     assert "decommissioned" in names[0].note
 
 

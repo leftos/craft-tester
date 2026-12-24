@@ -6,6 +6,7 @@
 # VOR, VOR/DME or VORTAC, or NDB.
 source: { title: "FAA VOR MON program update (ECA); AirNav and the Korea AIP ENR 4.1 (SMA, KAE)", dated: 2026-09-17 }
 navaid_names:
+  - { id: CCR, spoken: Concord VOR, note: "Concord VOR/DME, Concord CA, decommissioned and absent from the CIFP from AIRAC 2613 (2026-12-24); SKW2345 files SFO4 CCR CCR2" }
   - { id: ECA, spoken: Manteca VOR, note: "Manteca VOR/DME, Stockton CA, decommissioned 2018-03-29 under the VOR MON program; N436MS files OAK V244 ECA" }
   - { id: SMA, spoken: Saint Mary's NDB, note: "St. Mary's NDB at St. Mary's, AK (PASM), filed on J179 after Middleton Island" }
   - { id: KAE, spoken: Gangwon VOR, note: "Gangwon VORTAC at Gangneung, South Korea, filed on B467 and G597 into RKSI" }
