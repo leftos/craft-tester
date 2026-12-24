@@ -20,8 +20,8 @@ def _oakland_row(navaid_lines: list[str]) -> str:
 
 
 def test_the_class_field_names_the_facility(ksfo_navaids: dict[str, Navaid]) -> None:
-    kinds = {ident: ksfo_navaids[ident].kind for ident in ("RBL", "SAC", "OAK", "CCR", "PWE", "ST")}
-    assert kinds == {"RBL": "VORTAC", "SAC": "VORTAC", "OAK": "VOR/DME", "CCR": "VOR/DME", "PWE": "DME", "ST": "NDB"}
+    kinds = {ident: ksfo_navaids[ident].kind for ident in ("RBL", "SAC", "OAK", "PWE", "ST")}
+    assert kinds == {"RBL": "VORTAC", "SAC": "VORTAC", "OAK": "VOR/DME", "PWE": "DME", "ST": "NDB"}
 
 
 def test_every_vor_based_facility_is_spoken_as_a_vor(ksfo_navaids: dict[str, Navaid]) -> None:

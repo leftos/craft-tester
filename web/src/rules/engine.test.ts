@@ -21,6 +21,7 @@ const ksfo = ksfoJson as unknown as AirportData;
 const koak = koakJson as unknown as AirportData;
 const cndel = sidOf(koak, 'CNDEL');
 const oak = sidOf(koak, 'OAK');
+const sahey = sidOf(ksfo, 'SAHEY');
 
 const BASE: Scenario = {
   callsign: 'UAL1',
@@ -268,12 +269,12 @@ const CASES: [string, Partial<Scenario>, Expectation][] = [
     'a jet south via SUSEY off 10R gets SAHEY',
     {
       ...SOUTHBOUND_LAX,
-      filedRoute: 'SAHEY4 SUSEY EBAYE BURGL IRNMN2',
+      filedRoute: `${sahey.id} SUSEY EBAYE BURGL IRNMN2`,
       runwayConfigId: '19/10',
       departureRunway: '10R',
     },
     {
-      sidId: 'SAHEY4',
+      sidId: sahey.id,
       route: { template: 'transition', fix: 'SUSEY' },
       altitude: { phrase: 'climb_via' },
       frequency: '135.1',

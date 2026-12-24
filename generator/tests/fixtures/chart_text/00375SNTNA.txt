@@ -25,8 +25,7 @@ SYRAH
 052°
 013°
 003°
-045°
-035°
+045°035°
 067°
 057°
 (7)
@@ -75,5 +74,5 @@ AL-375 (FAA)
 . . . .on (transition).  Maintain 3000.  Expect filed altitude 10 minutes after departure.
 then on depicted route to SNTNA.  Thence . . . .
 TAKEOFF RUNWAYS 28L/R: Climb heading 284° to 520, then direct KYNNG,
-SW-2,  03 SEP 2026  to  01 OCT 2026
-SW-2,  03 SEP 2026  to  01 OCT 2026
+SW-2,  24 DEC 2026  to  21 JAN 2027
+SW-2,  24 DEC 2026  to  21 JAN 2027

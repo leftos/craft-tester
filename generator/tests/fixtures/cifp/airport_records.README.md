@@ -5,10 +5,10 @@ hand-entered `lat`/`lon`, checked in so the merge tests never touch the network.
 
 | field | value |
 |---|---|
-| AIRAC cycle | 2611 |
-| effective | 2026-10-29 |
-| source | `https://aeronav.faa.gov/Upload_313-d/cifp/CIFP_261029.zip`, member `FAACIFP18` |
-| captured | 2026-10-29 |
+| AIRAC cycle | 2613 |
+| effective | 2026-12-24 |
+| source | `https://aeronav.faa.gov/Upload_313-d/cifp/CIFP_261224.zip`, member `FAACIFP18` |
+| captured | 2026-12-24 |
 | filter | `line[0] == "S" and line[4] == "P" and line[12] == "A"`, keeping KSFO and the 40 destinations |
 | rows | 41, every row 132 characters |
 

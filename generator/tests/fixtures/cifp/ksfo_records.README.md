@@ -5,12 +5,12 @@ the network.
 
 | field | value |
 |---|---|
-| AIRAC cycle | 2611 |
-| effective | 2026-10-29 |
-| source | `https://aeronav.faa.gov/Upload_313-d/cifp/CIFP_261029.zip`, member `FAACIFP18` |
-| captured | 2026-10-29 |
+| AIRAC cycle | 2613 |
+| effective | 2026-12-24 |
+| source | `https://aeronav.faa.gov/Upload_313-d/cifp/CIFP_261224.zip`, member `FAACIFP18` |
+| captured | 2026-12-24 |
 | filter | `line[6:10] == "KSFO" and line[12] in "DG"` |
-| rows | 218 (210 SID legs, 8 runways), every row 132 characters |
+| rows | 214 (206 SID legs, 8 runways), every row 132 characters |
 
 Public domain: FAA Coded Instrument Flight Procedures data, published free of charge by the FAA
 Aeronautical Information Services (AJV-A).

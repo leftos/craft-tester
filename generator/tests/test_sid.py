@@ -13,7 +13,13 @@ from craft_generator.cifp.sid import (
 )
 
 KSFO_RUNWAYS = ("01L", "01R", "10L", "10R", "19L", "19R", "28L", "28R")
-EXPECTED_SIDS = {"CIITY3", "GAPP7", "GNNRR3", "MOLEN9", "NIITE4", "SAHEY4", "SEGUL1", "SNTNA2", "SSTIK5", "TRUKN2", "WESLA5"}
+EXPECTED_FAMILIES = {"CIITY", "GAPP", "GNNRR", "MOLEN", "NIITE", "SAHEY", "SEGUL", "SNTNA", "SSTIK", "TRUKN", "WESLA"}
+
+
+def sid_of(sids: dict[str, CifpSid], family: str) -> CifpSid:
+    """Return the one SID of a family, whatever version the cycle publishes."""
+    [sid] = [sid for sid in sids.values() if sid.family == family]
+    return sid
 
 
 def leg(**overrides: object) -> SidRecord:
@@ -78,22 +84,22 @@ def test_restriction_constraints() -> None:
 
 
 def test_every_published_ksfo_sid_is_grouped(ksfo_sids: dict[str, CifpSid]) -> None:
-    assert set(ksfo_sids) == EXPECTED_SIDS
-    assert "SFO5" not in ksfo_sids
+    assert sorted(sid.family for sid in ksfo_sids.values()) == sorted(EXPECTED_FAMILIES)
     assert all(sid.common_fixes == () for sid in ksfo_sids.values())
 
 
-def test_trukn2(ksfo_sids: dict[str, CifpSid]) -> None:
-    sid = ksfo_sids["TRUKN2"]
-    assert (sid.family, sid.version, sid.kind) == ("TRUKN", 2, "rnav_pilot_nav")
+def test_trukn_is_rnav_with_enroute_transitions(ksfo_sids: dict[str, CifpSid]) -> None:
+    sid = sid_of(ksfo_sids, "TRUKN")
+    assert sid.kind == "rnav_pilot_nav"
+    assert sid.id == f"{sid.family}{sid.version}"
     assert set(sid.runways) == {"01L", "01R", "28L", "28R"}
     assert transition_names(sid, "enroute") == {"DEDHD", "GRTFL", "MOGEE", "ORRCA", "SYRAH", "TIPRE"}
     assert transition_names(sid, "vector") == set()
     assert sid.has_crossing_restrictions
 
 
-def test_gapp7_is_a_vector_hybrid(ksfo_sids: dict[str, CifpSid]) -> None:
-    sid = ksfo_sids["GAPP7"]
+def test_gapp_is_a_vector_hybrid(ksfo_sids: dict[str, CifpSid]) -> None:
+    sid = sid_of(ksfo_sids, "GAPP")
     assert sid.kind == "vector_hybrid"
     assert transition_names(sid, "vector") == {"ALCOA", "BEBOP", "ENI", "OAK", "OSI", "SAU", "SGD"}
     assert transition_names(sid, "enroute") == set()
@@ -102,8 +108,8 @@ def test_gapp7_is_a_vector_hybrid(ksfo_sids: dict[str, CifpSid]) -> None:
     assert not sid.has_crossing_restrictions
 
 
-def test_molen9_is_conventional_with_crossing_restrictions(ksfo_sids: dict[str, CifpSid]) -> None:
-    sid = ksfo_sids["MOLEN9"]
+def test_molen_is_conventional_with_crossing_restrictions(ksfo_sids: dict[str, CifpSid]) -> None:
+    sid = sid_of(ksfo_sids, "MOLEN")
     assert sid.kind == "conventional_pilot_nav"
     assert transition_names(sid, "enroute") == {"ENI"}
     assert Restriction("SIPLY", "at_or_above", 2500, None) in sid.restrictions
@@ -111,14 +117,14 @@ def test_molen9_is_conventional_with_crossing_restrictions(ksfo_sids: dict[str, 
     assert sid.has_crossing_restrictions
 
 
-def test_sstik5_publishes_an_at_or_below(ksfo_sids: dict[str, CifpSid]) -> None:
-    sid = ksfo_sids["SSTIK5"]
+def test_sstik_publishes_an_at_or_below(ksfo_sids: dict[str, CifpSid]) -> None:
+    sid = sid_of(ksfo_sids, "SSTIK")
     assert Restriction("PORTE", "at_or_below", None, 10000) in sid.restrictions
     assert set(sid.runways) == {"01L", "01R"}
 
 
-def test_segul1_carries_its_transition_restriction(ksfo_sids: dict[str, CifpSid]) -> None:
-    sid = ksfo_sids["SEGUL1"]
+def test_segul_carries_its_transition_restriction(ksfo_sids: dict[str, CifpSid]) -> None:
+    sid = sid_of(ksfo_sids, "SEGUL")
     yyung = next(transition for transition in sid.transitions if transition.name == "YYUNG")
     assert yyung.kind == "enroute"
     assert "CYPRS" in yyung.fixes
@@ -133,7 +139,7 @@ def test_initial_climb_altitudes_are_absent_from_every_sid(ksfo_sids: dict[str, 
 
 
 def test_grouping_is_ordered_and_keyed_by_id(ksfo_sids: dict[str, CifpSid]) -> None:
-    assert list(ksfo_sids) == sorted(EXPECTED_SIDS)
+    assert list(ksfo_sids) == sorted(ksfo_sids)
     assert all(sid_id == sid.id for sid_id, sid in ksfo_sids.items())
 
 

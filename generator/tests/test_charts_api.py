@@ -45,7 +45,7 @@ def test_only_departure_procedures_are_kept(sfo_charts_payload: dict[str, list[d
 
 def test_chart_refs_carry_absolute_faa_urls(sfo_charts: list[ChartRef]) -> None:
     for chart in sfo_charts:
-        assert chart.pdf_url == f"https://aeronav.faa.gov/d-tpp/2609/{chart.pdf_name}"
+        assert chart.pdf_url == f"https://aeronav.faa.gov/d-tpp/2613/{chart.pdf_name}"
         assert chart.pdf_name.endswith(".PDF")
 
 

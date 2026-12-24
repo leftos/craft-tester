@@ -810,7 +810,7 @@
             "distanceNm": 158.6,
             "fix": "ABQ",
             "maa": 45000,
-            "mea": 18000,
+            "mea": 22000,
             "navaid": true
           },
           {
@@ -7157,7 +7157,7 @@
             "distanceNm": 158.6,
             "fix": "ABQ",
             "maa": 45000,
-            "mea": 18000,
+            "mea": 22000,
             "navaid": true
           },
           {
@@ -7524,20 +7524,6 @@
       "stretches": [
         [
           {
-            "distanceNm": 190.3,
-            "fix": "SPA",
-            "maa": 45000,
-            "mea": 23000,
-            "navaid": true
-          },
-          {
-            "distanceNm": 118.0,
-            "fix": "SPAYD",
-            "maa": 45000,
-            "mea": 23000,
-            "navaid": false
-          },
-          {
             "distanceNm": 30.0,
             "fix": "APE",
             "maa": 45000,
@@ -7669,20 +7655,6 @@
       "rnav": false,
       "stretches": [
         [
-          {
-            "distanceNm": 153.7,
-            "fix": "SPA",
-            "maa": 45000,
-            "mea": 18000,
-            "navaid": true
-          },
-          {
-            "distanceNm": 45.2,
-            "fix": "NEALS",
-            "maa": 45000,
-            "mea": 18000,
-            "navaid": false
-          },
           {
             "distanceNm": 24.9,
             "fix": "HVQ",
@@ -20668,28 +20640,28 @@
             "distanceNm": 5.1,
             "fix": "BYP",
             "maa": 17500,
-            "mea": 2400,
+            "mea": 2500,
             "navaid": true
           },
           {
             "distanceNm": 11.9,
             "fix": "OKUCI",
             "maa": 17500,
-            "mea": 2400,
+            "mea": 2500,
             "navaid": false
           },
           {
             "distanceNm": 12.4,
             "fix": "MONTE",
             "maa": 17500,
-            "mea": 2400,
+            "mea": 2500,
             "navaid": false
           },
           {
             "distanceNm": 10.0,
             "fix": "RAKOC",
             "maa": 17500,
-            "mea": 2400,
+            "mea": 2500,
             "navaid": false
           },
           {
@@ -20874,64 +20846,8 @@
             "navaid": false
           },
           {
-            "distanceNm": 21.1,
             "fix": "WHINS",
-            "maa": 17500,
-            "mea": 4000,
             "navaid": false
-          },
-          {
-            "distanceNm": 20.7,
-            "fix": "OTWAY",
-            "maa": 17500,
-            "mea": 4000,
-            "navaid": false
-          },
-          {
-            "distanceNm": 17.6,
-            "fix": "TAKEN",
-            "maa": 17500,
-            "mea": 6000,
-            "navaid": false
-          },
-          {
-            "distanceNm": 15.1,
-            "fix": "HMV",
-            "maa": 17500,
-            "mea": 6000,
-            "navaid": true
-          },
-          {
-            "distanceNm": 24.1,
-            "fix": "DAMAS",
-            "maa": 17500,
-            "mea": 7500,
-            "navaid": false
-          },
-          {
-            "distanceNm": 14.5,
-            "fix": "STOVE",
-            "maa": 17500,
-            "mea": 6000,
-            "navaid": false
-          },
-          {
-            "distanceNm": 10.0,
-            "fix": "SPEEL",
-            "maa": 17500,
-            "mea": 5400,
-            "navaid": false
-          },
-          {
-            "distanceNm": 15.1,
-            "fix": "MAXME",
-            "maa": 17500,
-            "mea": 5400,
-            "navaid": false
-          },
-          {
-            "fix": "PSK",
-            "navaid": true
           }
         ],
         [
@@ -21998,28 +21914,14 @@
             "distanceNm": 30.3,
             "fix": "ELW",
             "maa": 17500,
-            "mea": 3200,
+            "mea": 3700,
             "navaid": true
           },
           {
-            "distanceNm": 8.3,
+            "distanceNm": 16.7,
             "fix": "PEDAL",
             "maa": 17500,
-            "mea": 3200,
-            "navaid": false
-          },
-          {
-            "distanceNm": 0.9,
-            "fix": "CLEVA",
-            "maa": 17500,
-            "mea": 6200,
-            "navaid": false
-          },
-          {
-            "distanceNm": 7.5,
-            "fix": "DOODD",
-            "maa": 17500,
-            "mea": 6200,
+            "mea": 5300,
             "navaid": false
           },
           {
@@ -22037,15 +21939,8 @@
             "navaid": true
           },
           {
-            "distanceNm": 14.9,
+            "distanceNm": 22.3,
             "fix": "GENOD",
-            "maa": 17500,
-            "mea": 6200,
-            "navaid": false
-          },
-          {
-            "distanceNm": 7.4,
-            "fix": "SWENK",
             "maa": 17500,
             "mea": 6200,
             "navaid": false
@@ -25682,28 +25577,14 @@
             "distanceNm": 30.3,
             "fix": "ELW",
             "maa": 17500,
-            "mea": 3200,
+            "mea": 3700,
             "navaid": true
           },
           {
-            "distanceNm": 8.3,
+            "distanceNm": 16.7,
             "fix": "PEDAL",
             "maa": 17500,
-            "mea": 3200,
-            "navaid": false
-          },
-          {
-            "distanceNm": 0.9,
-            "fix": "CLEVA",
-            "maa": 17500,
-            "mea": 6200,
-            "navaid": false
-          },
-          {
-            "distanceNm": 7.5,
-            "fix": "DOODD",
-            "maa": 17500,
-            "mea": 6200,
+            "mea": 5300,
             "navaid": false
           },
           {
@@ -25714,33 +25595,11 @@
             "navaid": false
           },
           {
-            "distanceNm": 17.3,
             "fix": "SUG",
-            "maa": 17500,
-            "mea": 8800,
             "navaid": true
-          },
-          {
-            "distanceNm": 29.8,
-            "fix": "BUSIC",
-            "maa": 17500,
-            "mea": 9000,
-            "navaid": false
-          },
-          {
-            "distanceNm": 15.0,
-            "fix": "ROANS",
-            "maa": 17500,
-            "mea": 7000,
-            "navaid": false
-          },
-          {
-            "distanceNm": 23.4,
-            "fix": "HMV",
-            "maa": 17500,
-            "mea": 6700,
-            "navaid": true
-          },
+          }
+        ],
+        [
           {
             "distanceNm": 8.9,
             "fix": "GZG",
@@ -25950,82 +25809,11 @@
             "navaid": false
           },
           {
-            "distanceNm": 10.4,
             "fix": "BLOTS",
-            "maa": 17500,
-            "mea": 4000,
             "navaid": false
-          },
-          {
-            "distanceNm": 14.5,
-            "fix": "GREAT",
-            "maa": 17500,
-            "mea": 4000,
-            "navaid": false
-          },
-          {
-            "distanceNm": 4.3,
-            "fix": "RICHE",
-            "maa": 17500,
-            "mea": 2500,
-            "navaid": false
-          },
-          {
-            "distanceNm": 13.2,
-            "fix": "ZUKUR",
-            "maa": 17500,
-            "mea": 2500,
-            "navaid": false
-          },
-          {
-            "distanceNm": 12.0,
-            "fix": "CIBOB",
-            "maa": 17500,
-            "mea": 2500,
-            "navaid": false
-          },
-          {
-            "distanceNm": 22.9,
-            "fix": "CLT",
-            "maa": 17500,
-            "mea": 3000,
-            "navaid": true
-          },
-          {
-            "distanceNm": 10.7,
-            "fix": "MOPED",
-            "maa": 17500,
-            "mea": 3000,
-            "navaid": false
-          },
-          {
-            "distanceNm": 16.0,
-            "fix": "OWALT",
-            "maa": 17500,
-            "mea": 6000,
-            "navaid": false
-          },
-          {
-            "distanceNm": 28.6,
-            "fix": "JOTTA",
-            "maa": 17500,
-            "mea": 7000,
-            "navaid": false
-          },
-          {
-            "distanceNm": 23.0,
-            "fix": "MEGXE",
-            "maa": 17500,
-            "mea": 7000,
-            "navaid": false
-          },
-          {
-            "distanceNm": 13.0,
-            "fix": "DOILY",
-            "maa": 17500,
-            "mea": 6000,
-            "navaid": false
-          },
+          }
+        ],
+        [
           {
             "distanceNm": 24.0,
             "fix": "PSK",
@@ -27936,75 +27724,7 @@
             "navaid": false
           },
           {
-            "distanceNm": 44.8,
             "fix": "CAE",
-            "navaid": true
-          },
-          {
-            "distanceNm": 11.2,
-            "fix": "WILLS",
-            "maa": 17500,
-            "mea": 2700,
-            "navaid": false
-          },
-          {
-            "distanceNm": 11.6,
-            "fix": "UNARM",
-            "maa": 17500,
-            "mea": 2700,
-            "navaid": false
-          },
-          {
-            "distanceNm": 15.1,
-            "fix": "BUILD",
-            "maa": 17500,
-            "mea": 2700,
-            "navaid": false
-          },
-          {
-            "distanceNm": 8.3,
-            "fix": "SPA",
-            "maa": 17500,
-            "mea": 6200,
-            "navaid": true
-          },
-          {
-            "distanceNm": 5.4,
-            "fix": "CARTT",
-            "maa": 17500,
-            "mea": 6200,
-            "navaid": false
-          },
-          {
-            "distanceNm": 14.3,
-            "fix": "OBURY",
-            "maa": 17500,
-            "mea": 6200,
-            "navaid": false
-          },
-          {
-            "distanceNm": 17.3,
-            "fix": "SUG",
-            "maa": 17500,
-            "mea": 8800,
-            "navaid": true
-          },
-          {
-            "distanceNm": 29.8,
-            "fix": "BUSIC",
-            "maa": 17500,
-            "mea": 9000,
-            "navaid": false
-          },
-          {
-            "distanceNm": 15.0,
-            "fix": "ROANS",
-            "maa": 17500,
-            "mea": 7000,
-            "navaid": false
-          },
-          {
-            "fix": "HMV",
             "navaid": true
           }
         ],
@@ -37888,28 +37608,28 @@
             "distanceNm": 5.1,
             "fix": "BYP",
             "maa": 17500,
-            "mea": 2400,
+            "mea": 2500,
             "navaid": true
           },
           {
             "distanceNm": 11.9,
             "fix": "OKUCI",
             "maa": 17500,
-            "mea": 2400,
+            "mea": 2500,
             "navaid": false
           },
           {
             "distanceNm": 12.4,
             "fix": "MONTE",
             "maa": 17500,
-            "mea": 2400,
+            "mea": 2500,
             "navaid": false
           },
           {
             "distanceNm": 10.0,
             "fix": "RAKOC",
             "maa": 17500,
-            "mea": 2400,
+            "mea": 2500,
             "navaid": false
           },
           {
@@ -38390,7 +38110,7 @@
           },
           {
             "distanceNm": 7.0,
-            "fix": "OKZUC",
+            "fix": "DOOMM",
             "maa": 17500,
             "mea": 3400,
             "navaid": false
@@ -38981,61 +38701,11 @@
             "navaid": false
           },
           {
-            "distanceNm": 21.2,
             "fix": "SOT",
-            "maa": 17500,
-            "mea": 7000,
             "navaid": true
-          },
-          {
-            "distanceNm": 12.3,
-            "fix": "BARRD",
-            "maa": 17500,
-            "mea": 7000,
-            "navaid": false
-          },
-          {
-            "distanceNm": 25.9,
-            "fix": "AFTEN",
-            "maa": 17500,
-            "mea": 6000,
-            "navaid": false
-          },
-          {
-            "distanceNm": 15.1,
-            "fix": "HMV",
-            "maa": 17500,
-            "mea": 6000,
-            "navaid": true
-          },
-          {
-            "distanceNm": 24.1,
-            "fix": "DAMAS",
-            "maa": 17500,
-            "mea": 7500,
-            "navaid": false
-          },
-          {
-            "distanceNm": 14.5,
-            "fix": "STOVE",
-            "maa": 17500,
-            "mea": 6000,
-            "navaid": false
-          },
-          {
-            "distanceNm": 10.0,
-            "fix": "SPEEL",
-            "maa": 17500,
-            "mea": 5400,
-            "navaid": false
-          },
-          {
-            "distanceNm": 15.1,
-            "fix": "MAXME",
-            "maa": 17500,
-            "mea": 5400,
-            "navaid": false
-          },
+          }
+        ],
+        [
           {
             "distanceNm": 32.0,
             "fix": "PSK",
@@ -44440,7 +44110,7 @@
             "distanceNm": 42.3,
             "fix": "AXN",
             "maa": 17500,
-            "mea": 3500,
+            "mea": 6000,
             "navaid": true
           },
           {
@@ -54160,47 +53830,6 @@
             "fix": "HUSTN",
             "navaid": false
           }
-        ],
-        [
-          {
-            "distanceNm": 24.2,
-            "fix": "MOPED",
-            "maa": 17500,
-            "mea": 4000,
-            "navaid": false
-          },
-          {
-            "distanceNm": 10.0,
-            "fix": "BZM",
-            "maa": 17500,
-            "mea": 7500,
-            "navaid": true
-          },
-          {
-            "distanceNm": 3.0,
-            "fix": "GOWBE",
-            "maa": 17500,
-            "mea": 7500,
-            "navaid": false
-          },
-          {
-            "distanceNm": 10.1,
-            "fix": "COREX",
-            "maa": 17500,
-            "mea": 7500,
-            "navaid": false
-          },
-          {
-            "distanceNm": 32.0,
-            "fix": "HOMEK",
-            "maa": 17500,
-            "mea": 7500,
-            "navaid": false
-          },
-          {
-            "fix": "HMV",
-            "navaid": true
-          }
         ]
       ]
     },
@@ -54847,39 +54476,11 @@
       "stretches": [
         [
           {
-            "distanceNm": 15.0,
+            "distanceNm": 56.2,
             "fix": "ELW",
             "maa": 17500,
             "mea": 2900,
             "navaid": true
-          },
-          {
-            "distanceNm": 0.9,
-            "fix": "PELZE",
-            "maa": 17500,
-            "mea": 2900,
-            "navaid": false
-          },
-          {
-            "distanceNm": 12.6,
-            "fix": "NINYI",
-            "maa": 17500,
-            "mea": 2900,
-            "navaid": false
-          },
-          {
-            "distanceNm": 9.2,
-            "fix": "WANOL",
-            "maa": 17500,
-            "mea": 2900,
-            "navaid": false
-          },
-          {
-            "distanceNm": 18.5,
-            "fix": "DUNKE",
-            "maa": 17500,
-            "mea": 2900,
-            "navaid": false
           },
           {
             "fix": "SPA",
@@ -56058,28 +55659,28 @@
             "distanceNm": 5.1,
             "fix": "BYP",
             "maa": 17500,
-            "mea": 2400,
+            "mea": 2500,
             "navaid": true
           },
           {
             "distanceNm": 11.9,
             "fix": "OKUCI",
             "maa": 17500,
-            "mea": 2400,
+            "mea": 2500,
             "navaid": false
           },
           {
             "distanceNm": 12.4,
             "fix": "MONTE",
             "maa": 17500,
-            "mea": 2400,
+            "mea": 2500,
             "navaid": false
           },
           {
             "distanceNm": 10.0,
             "fix": "RAKOC",
             "maa": 17500,
-            "mea": 2400,
+            "mea": 2500,
             "navaid": false
           },
           {
@@ -57678,49 +57279,49 @@
             "distanceNm": 16.0,
             "fix": "ELY",
             "maa": 17500,
-            "mea": 14000,
+            "mea": 16000,
             "navaid": true
           },
           {
             "distanceNm": 9.0,
             "fix": "HARRV",
             "maa": 17500,
-            "mea": 14000,
+            "mea": 16000,
             "navaid": false
           },
           {
             "distanceNm": 36.2,
             "fix": "INGOL",
             "maa": 17500,
-            "mea": 14000,
+            "mea": 16000,
             "navaid": false
           },
           {
             "distanceNm": 7.9,
             "fix": "JEBEG",
             "maa": 17500,
-            "mea": 14000,
+            "mea": 16000,
             "navaid": false
           },
           {
             "distanceNm": 3.1,
             "fix": "YANKU",
             "maa": 17500,
-            "mea": 14000,
+            "mea": 16000,
             "navaid": false
           },
           {
             "distanceNm": 8.0,
             "fix": "SIKEE",
             "maa": 17500,
-            "mea": 14000,
+            "mea": 16000,
             "navaid": false
           },
           {
             "distanceNm": 17.0,
             "fix": "DUCAY",
             "maa": 17500,
-            "mea": 14000,
+            "mea": 16000,
             "navaid": false
           },
           {
@@ -58905,61 +58506,11 @@
             "navaid": false
           },
           {
-            "distanceNm": 9.0,
             "fix": "LOZ",
-            "maa": 17500,
-            "mea": 6900,
             "navaid": true
-          },
-          {
-            "distanceNm": 22.6,
-            "fix": "JARAM",
-            "maa": 17500,
-            "mea": 6900,
-            "navaid": false
-          },
-          {
-            "distanceNm": 41.9,
-            "fix": "ROSAR",
-            "maa": 17500,
-            "mea": 6900,
-            "navaid": false
-          },
-          {
-            "distanceNm": 28.6,
-            "fix": "YUMMY",
-            "maa": 17500,
-            "mea": 6900,
-            "navaid": false
-          },
-          {
-            "distanceNm": 13.6,
-            "fix": "HMV",
-            "maa": 17500,
-            "mea": 6900,
-            "navaid": true
-          },
-          {
-            "distanceNm": 26.7,
-            "fix": "STAIN",
-            "maa": 17500,
-            "mea": 8500,
-            "navaid": false
-          },
-          {
-            "distanceNm": 25.3,
-            "fix": "MULBE",
-            "maa": 17500,
-            "mea": 8500,
-            "navaid": false
-          },
-          {
-            "distanceNm": 41.7,
-            "fix": "BURCH",
-            "maa": 17500,
-            "mea": 3500,
-            "navaid": false
-          },
+          }
+        ],
+        [
           {
             "distanceNm": 18.8,
             "fix": "GSO",
@@ -61414,28 +60965,7 @@
             "navaid": false
           },
           {
-            "distanceNm": 22.1,
             "fix": "SUG",
-            "maa": 17500,
-            "mea": 8000,
-            "navaid": true
-          },
-          {
-            "distanceNm": 32.7,
-            "fix": "WEAKS",
-            "maa": 17500,
-            "mea": 9000,
-            "navaid": false
-          },
-          {
-            "distanceNm": 13.8,
-            "fix": "UNICO",
-            "maa": 17500,
-            "mea": 7000,
-            "navaid": false
-          },
-          {
-            "fix": "HMV",
             "navaid": true
           }
         ]
@@ -63975,13 +63505,6 @@
       "stretches": [
         [
           {
-            "distanceNm": 24.9,
-            "fix": "CLT",
-            "maa": 17500,
-            "mea": 3100,
-            "navaid": true
-          },
-          {
             "distanceNm": 22.6,
             "fix": "LOCAS",
             "maa": 17500,
@@ -64158,68 +63681,6 @@
           },
           {
             "fix": "HEFIN",
-            "navaid": false
-          }
-        ],
-        [
-          {
-            "distanceNm": 25.6,
-            "fix": "NELLO",
-            "maa": 17500,
-            "mea": 6000,
-            "navaid": false
-          },
-          {
-            "distanceNm": 11.7,
-            "fix": "ANNYE",
-            "maa": 17500,
-            "mea": 6000,
-            "navaid": false
-          },
-          {
-            "distanceNm": 19.3,
-            "fix": "TALLE",
-            "maa": 17500,
-            "mea": 6000,
-            "navaid": false
-          },
-          {
-            "distanceNm": 38.9,
-            "fix": "ODF",
-            "maa": 17500,
-            "mea": 4000,
-            "navaid": true
-          },
-          {
-            "distanceNm": 16.4,
-            "fix": "PEDAL",
-            "maa": 17500,
-            "mea": 4000,
-            "navaid": false
-          },
-          {
-            "distanceNm": 15.3,
-            "fix": "PELAM",
-            "maa": 17500,
-            "mea": 3000,
-            "navaid": false
-          },
-          {
-            "distanceNm": 26.0,
-            "fix": "SPA",
-            "maa": 17500,
-            "mea": 2300,
-            "navaid": true
-          },
-          {
-            "distanceNm": 6.0,
-            "fix": "EHAXY",
-            "maa": 17500,
-            "mea": 2300,
-            "navaid": false
-          },
-          {
-            "fix": "LOCKS",
             "navaid": false
           }
         ]
@@ -67666,15 +67127,11 @@
           {
             "distanceNm": 13.0,
             "fix": "YUMMY",
-            "maa": 17500,
-            "mea": 6400,
             "navaid": false
           },
           {
             "distanceNm": 18.8,
             "fix": "HILTO",
-            "maa": 17500,
-            "mea": 6400,
             "navaid": false
           },
           {
@@ -68080,8 +67537,17 @@
             "navaid": false
           },
           {
-            "distanceNm": 29.4,
+            "distanceNm": 7.4,
             "fix": "ZAGGY",
+            "maa": 17500,
+            "mea": 1800,
+            "navaid": false
+          },
+          {
+            "distanceNm": 22.0,
+            "fix": "IRAKE",
+            "maa": 17500,
+            "mea": 1800,
             "navaid": false
           },
           {
@@ -69997,7 +69463,7 @@
           },
           {
             "distanceNm": 7.0,
-            "fix": "OKZUC",
+            "fix": "DOOMM",
             "maa": 17500,
             "mea": 3400,
             "navaid": false
@@ -71255,15 +70721,11 @@
           {
             "distanceNm": 13.0,
             "fix": "YUMMY",
-            "maa": 17500,
-            "mea": 6400,
             "navaid": false
           },
           {
             "distanceNm": 18.8,
             "fix": "HILTO",
-            "maa": 17500,
-            "mea": 6400,
             "navaid": false
           },
           {
@@ -75367,34 +74829,6 @@
       ]
     },
     {
-      "id": "V605",
-      "level": "low",
-      "oneWay": false,
-      "rnav": false,
-      "stretches": [
-        [
-          {
-            "distanceNm": 31.1,
-            "fix": "SPA",
-            "maa": 17500,
-            "mea": 7000,
-            "navaid": true
-          },
-          {
-            "distanceNm": 53.8,
-            "fix": "GENOD",
-            "maa": 17500,
-            "mea": 10000,
-            "navaid": false
-          },
-          {
-            "fix": "HMV",
-            "navaid": true
-          }
-        ]
-      ]
-    },
-    {
       "id": "V607",
       "level": "low",
       "oneWay": false,
@@ -78239,9 +77673,9 @@
   ],
   "provenance": {
     "airac": {
-      "cifpSha256": "877bd911e105b9b1e85fa970c55488f6ad987760814f45c42b84017cd5d6c1c9",
-      "cycle": "2611",
-      "effective": "2026-10-29"
+      "cifpSha256": "6ebfecf3215184dc35f00999ddc477ab7b427925c54eacd2d094552989edce48",
+      "cycle": "2613",
+      "effective": "2026-12-24"
     },
     "chartsApi": "https://charts-api.oakartcc.org/v1/charts?apt=SFO",
     "secondarySources": [
@@ -80812,7 +80246,7 @@
           },
           {
             "family": "KAENA",
-            "id": "KAENA5",
+            "id": "KAENA6",
             "rnav": true,
             "transitions": [
               "AHHEE",
@@ -82358,7 +81792,7 @@
     {
       "baseFix": "CIITY",
       "chart": {
-        "pdfUrl": "https://aeronav.faa.gov/d-tpp/2611/00375CIITY.PDF"
+        "pdfUrl": "https://aeronav.faa.gov/d-tpp/2613/00375CIITY.PDF"
       },
       "chartExpectFiledAltitudeMinutes": 10,
       "chartFrequencies": [
@@ -82443,7 +81877,7 @@
     },
     {
       "chart": {
-        "pdfUrl": "https://aeronav.faa.gov/d-tpp/2611/00375GAP.PDF"
+        "pdfUrl": "https://aeronav.faa.gov/d-tpp/2613/00375GAP.PDF"
       },
       "chartExpectFiledAltitudeMinutes": 10,
       "chartFrequencies": [
@@ -82528,7 +81962,7 @@
     {
       "baseFix": "GNNRR",
       "chart": {
-        "pdfUrl": "https://aeronav.faa.gov/d-tpp/2611/00375GNNRR.PDF"
+        "pdfUrl": "https://aeronav.faa.gov/d-tpp/2613/00375GNNRR.PDF"
       },
       "chartExpectFiledAltitudeMinutes": 10,
       "chartFrequencies": [
@@ -82591,7 +82025,7 @@
     {
       "baseFix": "MOLEN",
       "chart": {
-        "pdfUrl": "https://aeronav.faa.gov/d-tpp/2611/00375MOLEN.PDF"
+        "pdfUrl": "https://aeronav.faa.gov/d-tpp/2613/00375MOLEN.PDF"
       },
       "chartExpectFiledAltitudeMinutes": 10,
       "chartFrequencies": [
@@ -82644,7 +82078,7 @@
     {
       "baseFix": "NIITE",
       "chart": {
-        "pdfUrl": "https://aeronav.faa.gov/d-tpp/2611/00375NIITE.PDF"
+        "pdfUrl": "https://aeronav.faa.gov/d-tpp/2613/00375NIITE.PDF"
       },
       "chartExpectFiledAltitudeMinutes": 10,
       "chartFrequencies": [
@@ -82726,7 +82160,7 @@
     {
       "baseFix": "SAHEY",
       "chart": {
-        "pdfUrl": "https://aeronav.faa.gov/d-tpp/2611/00375SAHEY.PDF"
+        "pdfUrl": "https://aeronav.faa.gov/d-tpp/2613/00375SAHEY.PDF"
       },
       "chartExpectFiledAltitudeMinutes": 10,
       "chartFrequencies": [
@@ -82734,13 +82168,18 @@
           "frequency": "135.1"
         }
       ],
-      "chartName": "SAHEY FOUR (RNAV)",
+      "chartName": "SAHEY FIVE (RNAV)",
       "climbViaEligible": true,
       "family": "SAHEY",
       "hasCrossingRestrictions": true,
-      "id": "SAHEY4",
+      "id": "SAHEY5",
       "kind": "rnav_pilot_nav",
       "restrictions": [
+        {
+          "altitudeDescription": "at_or_above",
+          "altitudeOneFeet": 2600,
+          "fix": "SAHEY"
+        },
         {
           "altitudeDescription": "at_or_above",
           "altitudeOneFeet": 6000,
@@ -82750,16 +82189,6 @@
           "altitudeDescription": "at_or_above",
           "altitudeOneFeet": 9000,
           "fix": "MCOVY"
-        },
-        {
-          "altitudeDescription": "at_or_above",
-          "altitudeOneFeet": 5000,
-          "fix": "CIITY"
-        },
-        {
-          "altitudeDescription": "at_or_above",
-          "altitudeOneFeet": 13000,
-          "fix": "HOPII"
         }
       ],
       "rnavRequired": true,
@@ -82770,7 +82199,7 @@
         "19L",
         "19R"
       ],
-      "spoken": "Sahey Four",
+      "spoken": "Sahey Five",
       "topAltitude": {
         "feet": 19000,
         "kind": "published"
@@ -82804,7 +82233,7 @@
     },
     {
       "chart": {
-        "pdfUrl": "https://aeronav.faa.gov/d-tpp/2611/00375SANFRANCISCO.PDF"
+        "pdfUrl": "https://aeronav.faa.gov/d-tpp/2613/00375SANFRANCISCO.PDF"
       },
       "chartExpectFiledAltitudeMinutes": 10,
       "chartFrequencies": [
@@ -82841,7 +82270,7 @@
     {
       "baseFix": "SEGUL",
       "chart": {
-        "pdfUrl": "https://aeronav.faa.gov/d-tpp/2611/00375SEGUL.PDF"
+        "pdfUrl": "https://aeronav.faa.gov/d-tpp/2613/00375SEGUL.PDF"
       },
       "chartExpectFiledAltitudeMinutes": 10,
       "chartFrequencies": [
@@ -82891,7 +82320,7 @@
     {
       "baseFix": "SNTNA",
       "chart": {
-        "pdfUrl": "https://aeronav.faa.gov/d-tpp/2611/00375SNTNA.PDF"
+        "pdfUrl": "https://aeronav.faa.gov/d-tpp/2613/00375SNTNA.PDF"
       },
       "chartExpectFiledAltitudeMinutes": 10,
       "chartFrequencies": [
@@ -82959,7 +82388,7 @@
     {
       "baseFix": "PORTE",
       "chart": {
-        "pdfUrl": "https://aeronav.faa.gov/d-tpp/2611/00375SSTIK.PDF"
+        "pdfUrl": "https://aeronav.faa.gov/d-tpp/2613/00375SSTIK.PDF"
       },
       "chartExpectFiledAltitudeMinutes": 10,
       "chartFrequencies": [
@@ -83027,7 +82456,7 @@
     {
       "baseFix": "TRUKN",
       "chart": {
-        "pdfUrl": "https://aeronav.faa.gov/d-tpp/2611/00375TRUKN.PDF"
+        "pdfUrl": "https://aeronav.faa.gov/d-tpp/2613/00375TRUKN.PDF"
       },
       "chartExpectFiledAltitudeMinutes": 10,
       "chartFrequencies": [
@@ -83103,7 +82532,7 @@
     {
       "baseFix": "PORTE",
       "chart": {
-        "pdfUrl": "https://aeronav.faa.gov/d-tpp/2611/00375WESLA.PDF"
+        "pdfUrl": "https://aeronav.faa.gov/d-tpp/2613/00375WESLA.PDF"
       },
       "chartExpectFiledAltitudeMinutes": 10,
       "chartFrequencies": [

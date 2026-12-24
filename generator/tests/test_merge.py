@@ -41,18 +41,18 @@ TRUKN_TRANSITION_FIXES = ["DEDHD", "GRTFL", "MOGEE", "ORRCA", "SYRAH", "TIPRE"]
 KSFO_LATITUDE = 37.618806
 KSFO_LONGITUDE = -122.375417
 BASE_FIXES = {
-    "CIITY3": "CIITY",
-    "GNNRR3": "GNNRR",
-    "MOLEN9": "MOLEN",
-    "NIITE4": "NIITE",
-    "SAHEY4": "SAHEY",
-    "SEGUL1": "SEGUL",
-    "SNTNA2": "SNTNA",
-    "SSTIK5": "PORTE",
-    "TRUKN2": "TRUKN",
-    "WESLA5": "PORTE",
+    "CIITY": "CIITY",
+    "GNNRR": "GNNRR",
+    "MOLEN": "MOLEN",
+    "NIITE": "NIITE",
+    "SAHEY": "SAHEY",
+    "SEGUL": "SEGUL",
+    "SNTNA": "SNTNA",
+    "SSTIK": "PORTE",
+    "TRUKN": "TRUKN",
+    "WESLA": "PORTE",
 }
-NO_BASE_FIX = ["GAPP7", "SFO5"]
+NO_BASE_FIX = ["GAPP", "SFO"]
 TEC_ROUTE_COUNT = 56
 LOA_RULE_COUNT = 24
 TEC_SOURCE = "ZOA Reference Tool, TEC/AAR/ADR Routes, https://reference.oakartcc.org/routes"
@@ -67,7 +67,7 @@ CHART_EXPECT_MINUTES = 10
 
 
 def _sids(document: Document) -> dict[str, Document]:
-    return {sid["id"]: sid for sid in document["sids"]}
+    return {sid["family"]: sid for sid in document["sids"]}
 
 
 def _destinations(document: Document) -> dict[str, Document]:
@@ -98,45 +98,45 @@ def test_every_published_departure_becomes_a_sid(ksfo_document: Document) -> Non
 
 
 def test_the_radar_vector_sid_comes_from_the_override(ksfo_document: Document) -> None:
-    sfo5 = _sids(ksfo_document)["SFO5"]
-    assert sfo5["kind"] == "radar_vectors"
-    assert sfo5["runways"] == ["01L", "01R", "28L", "28R"]
-    assert sfo5["transitions"] == []
-    assert sfo5["climbViaEligible"] is False
-    assert sfo5["routePhrasing"] == "radar_vectors_fix"
+    sfo = _sids(ksfo_document)["SFO"]
+    assert sfo["kind"] == "radar_vectors"
+    assert sfo["runways"] == ["01L", "01R", "28L", "28R"]
+    assert sfo["transitions"] == []
+    assert sfo["climbViaEligible"] is False
+    assert sfo["routePhrasing"] == "radar_vectors_fix"
 
 
 def test_the_vector_sid_keeps_its_cifp_transitions_unspoken(ksfo_document: Document) -> None:
-    gapp7 = _sids(ksfo_document)["GAPP7"]
-    assert gapp7["kind"] == "vector_hybrid"
-    assert len(gapp7["transitions"]) == GAPP_TRANSITION_COUNT
-    assert {transition["kind"] for transition in gapp7["transitions"]} == {"vector"}
-    assert [transition["fix"] for transition in gapp7["transitions"] if transition["spokenAsTransition"]] == []
+    gapp = _sids(ksfo_document)["GAPP"]
+    assert gapp["kind"] == "vector_hybrid"
+    assert len(gapp["transitions"]) == GAPP_TRANSITION_COUNT
+    assert {transition["kind"] for transition in gapp["transitions"]} == {"vector"}
+    assert [transition["fix"] for transition in gapp["transitions"] if transition["spokenAsTransition"]] == []
 
 
 def test_a_published_top_altitude_makes_a_sid_climb_via_eligible(ksfo_document: Document) -> None:
-    trukn2 = _sids(ksfo_document)["TRUKN2"]
-    assert trukn2["topAltitude"] == {"kind": "published", "feet": TRUKN_TOP_ALTITUDE_FEET}
-    assert trukn2["climbViaEligible"] is True
-    assert [transition["fix"] for transition in trukn2["transitions"]] == TRUKN_TRANSITION_FIXES
-    assert trukn2["transitions"][0]["spoken"] == "Dedhd"
-    assert trukn2["transitions"][0]["spokenAsTransition"] is True
+    trukn = _sids(ksfo_document)["TRUKN"]
+    assert trukn["topAltitude"] == {"kind": "published", "feet": TRUKN_TOP_ALTITUDE_FEET}
+    assert trukn["climbViaEligible"] is True
+    assert [transition["fix"] for transition in trukn["transitions"]] == TRUKN_TRANSITION_FIXES
+    assert trukn["transitions"][0]["spoken"] == "Dedhd"
+    assert trukn["transitions"][0]["spokenAsTransition"] is True
 
 
 def test_a_published_top_altitude_alone_makes_a_sid_climb_via_eligible(ksfo_document: Document) -> None:
-    sntna2 = _sids(ksfo_document)["SNTNA2"]
-    assert sntna2["hasCrossingRestrictions"] is False
-    assert sntna2["topAltitude"] == {"kind": "published", "feet": SNTNA_TOP_ALTITUDE_FEET}
-    assert sntna2["climbViaEligible"] is True
+    sntna = _sids(ksfo_document)["SNTNA"]
+    assert sntna["hasCrossingRestrictions"] is False
+    assert sntna["topAltitude"] == {"kind": "published", "feet": SNTNA_TOP_ALTITUDE_FEET}
+    assert sntna["climbViaEligible"] is True
 
 
 def test_a_hand_expect_note_wins_over_the_one_read_off_the_chart(ksfo_build_inputs: BuildInputs) -> None:
     overrides = ksfo_build_inputs.airport.overrides
-    sfo5 = replace(overrides.sids["SAN FRANCISCO FIVE"], expect_filed_altitude_minutes=HAND_EXPECT_MINUTES)
-    airport = replace(ksfo_build_inputs.airport, overrides=replace(overrides, sids={**overrides.sids, "SAN FRANCISCO FIVE": sfo5}))
+    sfo = replace(overrides.sids["SAN FRANCISCO FIVE"], expect_filed_altitude_minutes=HAND_EXPECT_MINUTES)
+    airport = replace(ksfo_build_inputs.airport, overrides=replace(overrides, sids={**overrides.sids, "SAN FRANCISCO FIVE": sfo}))
     sids = _sids(build_airport(replace(ksfo_build_inputs, airport=airport)))
-    assert sids["SFO5"]["chartExpectFiledAltitudeMinutes"] == HAND_EXPECT_MINUTES
-    assert sids["TRUKN2"]["chartExpectFiledAltitudeMinutes"] == CHART_EXPECT_MINUTES
+    assert sids["SFO"]["chartExpectFiledAltitudeMinutes"] == HAND_EXPECT_MINUTES
+    assert sids["TRUKN"]["chartExpectFiledAltitudeMinutes"] == CHART_EXPECT_MINUTES
 
 
 def _with_sid_override(inputs: BuildInputs, chart_name: str, **changes: Any) -> dict[str, Document]:
@@ -149,7 +149,7 @@ def _with_sid_override(inputs: BuildInputs, chart_name: str, **changes: Any) -> 
 def test_a_stated_restrictions_list_replaces_the_cifp_one(ksfo_build_inputs: BuildInputs) -> None:
     stated = (Restriction("SIXDY", "between", feet_low=1900, feet_high=3000), Restriction("WAGES", "at_or_above", feet_low=20000, feet_high=None))
     sids = _with_sid_override(ksfo_build_inputs, "TRUKN TWO (RNAV)", restrictions=stated)
-    assert sids["TRUKN2"]["restrictions"] == [
+    assert sids["TRUKN"]["restrictions"] == [
         {"fix": "SIXDY", "altitudeDescription": "between", "altitudeOneFeet": 1900, "altitudeTwoFeet": 3000},
         {"fix": "WAGES", "altitudeDescription": "at_or_above", "altitudeOneFeet": 20000},
     ]
@@ -158,14 +158,14 @@ def test_a_stated_restrictions_list_replaces_the_cifp_one(ksfo_build_inputs: Bui
 def test_a_stated_restrictions_list_sets_has_crossing_restrictions(ksfo_build_inputs: BuildInputs) -> None:
     stated = (Restriction("SNTNA", "at_or_above", feet_low=5000, feet_high=None),)
     sids = _with_sid_override(ksfo_build_inputs, "SNTNA TWO (RNAV)", restrictions=stated)
-    assert sids["SNTNA2"]["hasCrossingRestrictions"] is True
+    assert sids["SNTNA"]["hasCrossingRestrictions"] is True
 
 
 def test_an_explicit_has_crossing_restrictions_wins_over_a_stated_restrictions_list(ksfo_build_inputs: BuildInputs) -> None:
     stated = (Restriction("SNTNA", "at_or_above", feet_low=5000, feet_high=None),)
     sids = _with_sid_override(ksfo_build_inputs, "SNTNA TWO (RNAV)", restrictions=stated, has_crossing_restrictions=False)
-    assert sids["SNTNA2"]["hasCrossingRestrictions"] is False
-    assert sids["SNTNA2"]["restrictions"] == [{"fix": "SNTNA", "altitudeDescription": "at_or_above", "altitudeOneFeet": 5000}]
+    assert sids["SNTNA"]["hasCrossingRestrictions"] is False
+    assert sids["SNTNA"]["restrictions"] == [{"fix": "SNTNA", "altitudeDescription": "at_or_above", "altitudeOneFeet": 5000}]
 
 
 def test_a_chart_expect_note_reaches_the_document(ksfo_document: Document) -> None:
@@ -174,8 +174,8 @@ def test_a_chart_expect_note_reaches_the_document(ksfo_document: Document) -> No
 
 def test_a_sid_with_a_vector_segment_is_never_climb_via_eligible(ksfo_document: Document) -> None:
     sids = _sids(ksfo_document)
-    assert sids["GAPP7"]["climbViaEligible"] is False
-    assert sids["SFO5"]["climbViaEligible"] is False
+    assert sids["GAPP"]["climbViaEligible"] is False
+    assert sids["SFO"]["climbViaEligible"] is False
 
 
 def test_the_airport_carries_its_cifp_reference_point(ksfo_document: Document) -> None:
@@ -190,30 +190,30 @@ def test_an_airport_the_cifp_does_not_carry_fails_the_build(ksfo_build_inputs: B
 
 def test_the_base_fix_is_where_the_transitions_begin(ksfo_document: Document) -> None:
     sids = _sids(ksfo_document)
-    assert {sid_id: sid["baseFix"] for sid_id, sid in sids.items() if "baseFix" in sid} == BASE_FIXES
+    assert {family: sid["baseFix"] for family, sid in sids.items() if "baseFix" in sid} == BASE_FIXES
 
 
 def test_a_sid_whose_transitions_start_at_the_airport_has_no_base_fix(ksfo_document: Document) -> None:
     sids = _sids(ksfo_document)
-    assert [sid_id for sid_id in NO_BASE_FIX if "baseFix" not in sids[sid_id]] == NO_BASE_FIX
+    assert [family for family in NO_BASE_FIX if "baseFix" not in sids[family]] == NO_BASE_FIX
 
 
 def test_transitions_that_disagree_leave_the_base_fix_out(ksfo_build_inputs: BuildInputs) -> None:
-    trukn2 = ksfo_build_inputs.sids["TRUKN2"]
-    first, *rest = trukn2.transitions
+    trukn = next(sid for sid in ksfo_build_inputs.sids.values() if sid.family == "TRUKN")
+    first, *rest = trukn.transitions
     moved = replace(first, fixes=("ZZZZZ", *first.fixes))
-    sids = {**ksfo_build_inputs.sids, "TRUKN2": replace(trukn2, transitions=(moved, *rest))}
+    sids = {**ksfo_build_inputs.sids, trukn.id: replace(trukn, transitions=(moved, *rest))}
     document = build_airport(replace(ksfo_build_inputs, sids=sids))
-    assert "baseFix" not in _sids(document)["TRUKN2"]
+    assert "baseFix" not in _sids(document)["TRUKN"]
 
 
 def test_a_navaid_transition_is_spoken_by_name(ksfo_document: Document) -> None:
-    molen9 = _sids(ksfo_document)["MOLEN9"]
-    assert [(transition["fix"], transition["spoken"]) for transition in molen9["transitions"]] == [("ENI", "Mendocino")]
+    molen = _sids(ksfo_document)["MOLEN"]
+    assert [(transition["fix"], transition["spoken"]) for transition in molen["transitions"]] == [("ENI", "Mendocino")]
 
 
 def test_an_override_narrows_the_runways_the_cifp_codes(ksfo_document: Document) -> None:
-    assert _sids(ksfo_document)["SSTIK5"]["runways"] == ["01L"]
+    assert _sids(ksfo_document)["SSTIK"]["runways"] == ["01L"]
 
 
 def test_noise_window_times_are_normalised_to_hhmm(ksfo_document: Document) -> None:
@@ -1162,12 +1162,12 @@ def test_approach_categories_are_emitted_once_the_fleet_carries_them(ksfo_build_
 
 
 def test_a_climb_via_eligible_override_wins_over_the_computed_reading(ksfo_build_inputs: BuildInputs) -> None:
-    assert {sid["id"]: sid["climbViaEligible"] for sid in build_airport(ksfo_build_inputs)["sids"]}["GAPP7"] is False
+    assert {sid["family"]: sid["climbViaEligible"] for sid in build_airport(ksfo_build_inputs)["sids"]}["GAPP"] is False
     overrides = dict(ksfo_build_inputs.airport.overrides.sids)
     overrides["GAP SEVEN"] = replace(overrides["GAP SEVEN"], climb_via_eligible=True)
     airport = replace(ksfo_build_inputs.airport, overrides=replace(ksfo_build_inputs.airport.overrides, sids=overrides))
     document = build_airport(replace(ksfo_build_inputs, airport=airport))
-    assert {sid["id"]: sid["climbViaEligible"] for sid in document["sids"]}["GAPP7"] is True
+    assert {sid["family"]: sid["climbViaEligible"] for sid in document["sids"]}["GAPP"] is True
 
 
 def _with_training(inputs: BuildInputs, **changes: Any) -> BuildInputs:

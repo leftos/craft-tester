@@ -84,7 +84,7 @@ def test_non_numeric_sequence_returns_none() -> None:
 
 def test_fixture_splits_into_sid_legs_and_runways(ksfo_records: tuple[tuple[SidRecord, ...], tuple[RunwayRecord, ...]]) -> None:
     legs, runways = ksfo_records
-    assert len(legs) == 210
+    assert len(legs) == 206
     assert [runway.designator for runway in runways] == ["01L", "01R", "10L", "10R", "19L", "19R", "28L", "28R"]
     assert {leg.route_type for leg in legs} == {"1", "3", "4", "6", "T", "V"}
     assert all(len(leg.raw) == RECORD_LENGTH for leg in legs)
